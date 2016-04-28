@@ -11,7 +11,7 @@
 * 開閉センサー
 * 人感センサー
 
-![「スマ＠ホームシステム」](./images/sma_homeSystem.png)
+![「スマ＠ホームシステム」](https://github.com/afsdev-icloud/drawer/wiki/images/sma_homeSystem.jpg)
 
 ---
 ## インテリジェントホーム 〔イッツコム〕
