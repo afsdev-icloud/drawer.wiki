@@ -4,3 +4,5 @@ Welcome to the drawer wiki!
 
 * [Face API （Mobile Vision API）](Face_API)
 
+* [スマートホーム](Home_Network)
+
