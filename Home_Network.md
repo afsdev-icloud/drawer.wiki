@@ -11,12 +11,13 @@
 * 開閉センサー
 * 人感センサー
 
-![「スマ＠ホームシステム」](https://github.com/afsdev-icloud/drawer/wiki/images/sma_homeSystem.png)
+![「スマ＠ホームシステム」](https://github.com/afsdev-icloud/drawer/wiki/images/sma_homeSystem.jpg)
 
 ---
 ## インテリジェントホーム 〔イッツコム〕
 
 
+![「インテリジェントホーム」](https://github.com/afsdev-icloud/drawer/wiki/images/intelligent_home.jpg)
 
 ---
 # OKAO Vision （画像センシング） 〔オムロン〕
