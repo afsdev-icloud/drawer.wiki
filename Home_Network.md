@@ -16,6 +16,7 @@
 * 客層分析、人数カウント、個人認証などが可能
 * 開発に必要な情報を無償で提供（SensingEggメンバーサイト(無料)への登録が必要）
 
+![HVC-C2W](https://github.com/afsdev-icloud/drawer/wiki/images/hvc-c2w.png)
 ---
 
 # スマートホーム
