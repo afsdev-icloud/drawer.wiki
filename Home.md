@@ -6,3 +6,4 @@ Welcome to the drawer wiki!
 
 * [スマートホーム](Home_Network)
 
+* [センシング例](ex_sensing)
