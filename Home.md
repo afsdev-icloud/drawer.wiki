@@ -1,6 +1,6 @@
 Welcome to the drawer wiki!
 
-# 備忘録
+# 調査記録
 
 * [スマートホーム](Home_Network)
 
